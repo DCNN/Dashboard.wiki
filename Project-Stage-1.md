@@ -14,7 +14,7 @@ Now, We are going to go through, in detail, the behaviors of the master and slav
 
 This part seems a quite easy one, however, it is a start of our project, involving many essential operations such as model split and transmission.
 
-## Master
+### Master
 
 1. Start Web-Socket Server, waiting for slaves, counting the total number of slaves.
 2. Read the model from a local file, dividing it into different parts for slaves.
