@@ -1,14 +1,21 @@
-# Stage 1
+# Stage 1: Let's Start from Here
 
 ## Task Description
 
 In this stage, our target is to verify the possibility of implementing our previous thought: use an Android Web-Socket Server as the master and web clients as slaves. We also need to learn the basic usage of [deeplearnjs](https://deeplearnjs.org/) & [ConvNetJS](http://cs.stanford.edu/people/karpathy/convnetjs/). Tasks in this stage can be divided into 3 parts:
 
+0. Prepare & test the environment of *deeplearnjs*.
 1. Implement the distributed computing of single convolution layer, and verify its correctness.
 2. Implement the inference of a neural network with a input layer, an output layer and only 1 convolution layer.
 3. Implement the inference of a simple CNN.
 
 Now, We are going to go through, in detail, the behaviors of the master and slaves in each part.
+
+## Part 0
+
+1. Generate a Vue template for this project.
+2. Perform the inference of a simple neuron network such as LeNet on PC's Chrome.
+3. Migrate this into an Android device.
 
 ## Part 1
 
