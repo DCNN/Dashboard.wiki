@@ -11,15 +11,15 @@ In this stage, our target is to verify the possibility of implementing our previ
 
 Now, We are going to go through, in detail, the behaviors of the master and slaves in each part.
 
-## Part 0
+## Part 0 (Done)
 
 1. Generate a Vue template for this project.
 2. Perform the inference of a simple neuron network such as LeNet on PC's Chrome.
 3. Migrate this into an Android device.
 
-## Part 1
+## Part 1 (On-Going)
 
-This part seems a quite easy one, however, it is a start of our project, involving many essential operations such as model split and transmission.
+This part seems a quite easy one, however, it is a start of our project, involving many essential operations such as model split and transmission. We will perform the CIFAR-10 classification task in this part and we are going to read parameters from a *Tensorflow* checkpoint file.
 
 ### Master
 
